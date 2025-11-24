@@ -1,0 +1,26 @@
+fecha,producto,categoria,cantidad,precio_unitario,cliente,ciudad,total_venta
+2024-01-15,Macbook Pro 13,Electrónica,2,1500.0,Cliente A,Bogotá,3000.0
+2024-01-15,Airpods Pro,Electrónica,5,250.0,Cliente B,Medellín,1250.0
+2024-01-16,Iphone 14,Electrónica,3,800.0,Cliente C,Cali,2400.0
+2024-01-17,Samsung Galaxy S23,Electrónica,4,700.0,Cliente D,Bogotá,2800.0
+2024-01-18,Tablet Ipad,Electrónica,2,450.0,Cliente E,Medellín,900.0
+2024-01-19,Smartwatch Apple,Electrónica,6,350.0,Cliente F,Bogotá,2100.0
+2024-01-20,Laptop Dell,Electrónica,3,1200.0,Cliente G,Cali,3600.0
+2024-01-21,Audífonos Sony,Electrónica,8,150.0,Cliente H,Medellín,1200.0
+2024-01-22,Teclado Mecánico,Electrónica,10,80.0,Cliente I,Bogotá,800.0
+2024-01-23,"Monitor 24""",Electrónica,4,300.0,Cliente J,Cali,1200.0
+2024-01-24,Macbook Pro 13,Electrónica,1,1500.0,Cliente K,Bogotá,1500.0
+2024-01-25,Airpods Pro,Electrónica,3,250.0,Cliente L,Medellín,750.0
+2024-01-26,Iphone 14,Electrónica,2,800.0,Cliente M,Bogotá,1600.0
+2024-01-27,Samsung Galaxy S23,Electrónica,5,700.0,Cliente N,Cali,3500.0
+2024-01-28,Tablet Ipad,Electrónica,3,450.0,Cliente O,Medellín,1350.0
+2024-02-01,Smartwatch Apple,Electrónica,4,350.0,Cliente P,Bogotá,1400.0
+2024-02-02,Laptop Dell,Electrónica,2,1200.0,Cliente Q,Cali,2400.0
+2024-02-03,Audífonos Sony,Electrónica,6,150.0,Cliente R,Medellín,900.0
+2024-02-04,Teclado Mecánico,Electrónica,12,80.0,Cliente S,Bogotá,960.0
+2024-02-05,"Monitor 24""",Electrónica,3,300.0,Cliente T,Cali,900.0
+2024-02-06,Cámara Canon,Fotografía,2,600.0,Cliente U,Bogotá,1200.0
+2024-02-07,Impresora Hp,Oficina,3,200.0,Cliente V,Medellín,600.0
+2024-02-08,"Smart Tv 55""",Electrónica,1,1200.0,Cliente W,Cali,1200.0
+2024-02-09,Consola Playstation,Electrónica,2,400.0,Cliente X,Bogotá,800.0
+2024-02-10,Tablet Samsung,Electrónica,4,280.0,Cliente Y,Medellín,1120.0

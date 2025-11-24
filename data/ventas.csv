@@ -1,0 +1,26 @@
+fecha,producto,categoria,cantidad,precio_unitario,cliente,ciudad,total_venta
+2024-01-15,MacBook Pro 13,Electrónica,2,1500.00,Cliente A,Bogotá,3000.00
+2024-01-15,AirPods Pro,Electrónica,5,250.00,Cliente B,Medellín,1250.00
+2024-01-16,iPhone 14,Electrónica,3,800.00,Cliente C,Cali,2400.00
+2024-01-17,Samsung Galaxy S23,Electrónica,4,700.00,Cliente D,Bogotá,2800.00
+2024-01-18,Tablet iPad,Electrónica,2,450.00,Cliente E,Medellín,900.00
+2024-01-19,Smartwatch Apple,Electrónica,6,350.00,Cliente F,Bogotá,2100.00
+2024-01-20,Laptop Dell,Electrónica,3,1200.00,Cliente G,Cali,3600.00
+2024-01-21,Audífonos Sony,Electrónica,8,150.00,Cliente H,Medellín,1200.00
+2024-01-22,Teclado Mecánico,Electrónica,10,80.00,Cliente I,Bogotá,800.00
+2024-01-23,Monitor 24",Electrónica,4,300.00,Cliente J,Cali,1200.00
+2024-01-24,MacBook Pro 13,Electrónica,1,1500.00,Cliente K,Bogotá,1500.00
+2024-01-25,AirPods Pro,Electrónica,3,250.00,Cliente L,Medellín,750.00
+2024-01-26,iPhone 14,Electrónica,2,800.00,Cliente M,Bogotá,1600.00
+2024-01-27,Samsung Galaxy S23,Electrónica,5,700.00,Cliente N,Cali,3500.00
+2024-01-28,Tablet iPad,Electrónica,3,450.00,Cliente O,Medellín,1350.00
+2024-02-01,Smartwatch Apple,Electrónica,4,350.00,Cliente P,Bogotá,1400.00
+2024-02-02,Laptop Dell,Electrónica,2,1200.00,Cliente Q,Cali,2400.00
+2024-02-03,Audífonos Sony,Electrónica,6,150.00,Cliente R,Medellín,900.00
+2024-02-04,Teclado Mecánico,Electrónica,12,80.00,Cliente S,Bogotá,960.00
+2024-02-05,Monitor 24",Electrónica,3,300.00,Cliente T,Cali,900.00
+2024-02-06,Cámara Canon,Fotografía,2,600.00,Cliente U,Bogotá,1200.00
+2024-02-07,Impresora HP,Oficina,3,200.00,Cliente V,Medellín,600.00
+2024-02-08,Smart TV 55",Electrónica,1,1200.00,Cliente W,Cali,1200.00
+2024-02-09,Consola PlayStation,Electrónica,2,400.00,Cliente X,Bogotá,800.00
+2024-02-10,Tablet Samsung,Electrónica,4,280.00,Cliente Y,Medellín,1120.00
